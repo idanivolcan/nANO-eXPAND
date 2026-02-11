@@ -1,0 +1,7 @@
+{
+  "name": "Nano Banana Outpainter",
+  "description": "A minimal, AI-powered image outpainting tool that expands your photos seamlessly using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
